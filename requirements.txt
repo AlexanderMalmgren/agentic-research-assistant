@@ -1,0 +1,12 @@
+anthropic
+python-dotenv
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-core
+chromadb
+sentence-transformers
+pypdf
+huggingface_hub
