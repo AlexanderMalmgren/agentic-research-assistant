@@ -57,3 +57,5 @@ def test_full_pipeline():
 
     answer = summarizer_agent(question, context)
     assert len(answer) > 0
+
+# pytest testing/integration/ -v -k "test_anthropic_api_connection"
