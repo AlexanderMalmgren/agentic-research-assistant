@@ -13,7 +13,7 @@ __pycache__/
  
 # Vector database - auto-generated, machine specific
 dataProcessing/db/
-dataProcessing/docs
+dataProcessing/docs/thesis.pdf
  
 # OS files
 .DS_Store
